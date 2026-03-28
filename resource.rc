@@ -1,0 +1,4 @@
+#include "resource.h"
+
+IDR_MOD_MUSIC RCDATA "music.mod"
+IDI_APP_ICON  ICON   "icon.ico"

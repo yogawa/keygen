@@ -1,0 +1,25 @@
+# Compiled Binaries
+*.exe
+
+# Object Files
+*.o
+*.obj
+
+# Temporary/Cache Files
+*.tmp
+*.bak
+*.swp
+
+# IDE/Editor specific
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.vcxproj
+*.filters
+
+# Win32 Specific
+Thumbs.db
+Desktop.ini
